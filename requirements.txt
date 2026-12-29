@@ -1,0 +1,16 @@
+customtkinter
+tkinterdnd2
+Pillow
+PyMuPDF
+numpy
+easyocr
+anthropic
+google-genai
+python-docx
+openpyxl
+pandas
+rapidfuzz
+requests
+beautifulsoup4
+pystray; sys_platform == "win32"
+winotify; sys_platform == "win32"
